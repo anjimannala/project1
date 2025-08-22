@@ -1,0 +1,18 @@
+.cards{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+}
+
+
+.main{
+    width: 90vw;
+    height: 90vh;
+    background-color: rgb(71, 208, 208);
+    margin-left: 5%;
+    margin-right: 5%;
+    border: solid;
+    border-width: 2px;
+}
+
+
